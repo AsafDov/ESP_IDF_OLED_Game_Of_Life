@@ -3,6 +3,7 @@
 This project showcases an implementation of Conway's Game of Life on an SSD1306-based OLED display, powered by an ESP32 microcontroller. It is designed to highlight the use of a custom-built OLED driver and the critical role of multithreading and thread synchronization with FreeRTOS. 
 
 ![ezgif com-optimize (2)](https://github.com/user-attachments/assets/b330a6ac-f54e-4e12-bb70-048fd24c7d0e)
+
 Note: In the gif you can actually see how the OLED updates its pixles page by page from left to right.
 
 ---
